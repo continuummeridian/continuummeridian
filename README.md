@@ -17,7 +17,7 @@ We publish practical, openly licensed tools and guidance:
 | [venture-studio-playbook](../../venture-studio-playbook) | How we run an AI-native venture studio, stage by stage |
 | [engineering-handbook](../../engineering-handbook) | Our engineering standards and decision records |
 
-**Principles:** plain-text registers · explainable outputs · synthetic
-examples only · people make the decisions.
+**Principles:** plain-text registers · explainable outputs · examples drawn
+from real project experience, with no client data · people make the decisions.
 
 🌐 [continuummeridian.com](https://continuummeridian.com) · ✉️ hello@continuummeridian.com
