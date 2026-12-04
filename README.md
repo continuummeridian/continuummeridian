@@ -1,4 +1,4 @@
-## Continuum Meridian Ventures
+## Continuum Meridian Ventures Limited
 
 London-based technology and venture-building company working where
 **engineering standards, compliance and AI** meet. Our brand
